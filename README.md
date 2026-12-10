@@ -7,7 +7,7 @@ exploration, and practical applications in Data Analytics
 and Data Science.
 
 ## File
-- dataset.csv
+- bank_transactions_analysis.csv
 
 ## Purpose
 For educational purposes, data exploration, and analytical practice.
